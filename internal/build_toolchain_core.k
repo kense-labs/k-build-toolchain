@@ -1,4 +1,4 @@
-namespace core;
+namespace build_toolchain_core;
 
 import std;
 

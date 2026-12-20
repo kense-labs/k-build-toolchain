@@ -1,7 +1,7 @@
 namespace build_toolchain;
 
 import std;
-import .internal.core;
+import .internal.build_toolchain_core;
 
 struct ToolchainMatch {
     ok:          bool = false,
@@ -20,7 +20,7 @@ fn locate_compiler(maj: i64, minor: i64, pat: i64, min_maj: i64, min_minor: i64,
     if maj < 0 || minor < 0 || pat < 0 || min_maj < 0 || min_minor < 0 || min_pat < 0 {
         return ToolchainMatch { ok: false, rc: 1, .. };
     }
-    let cmp = core::cmp_semver(maj, minor, pat, min_maj, min_minor, min_pat);
+    let cmp = build_toolchain_core::cmp_semver(maj, minor, pat, min_maj, min_minor, min_pat);
     if cmp < 0 {
         return ToolchainMatch { ok: false, rc: 2, exact_match: false };
     }
