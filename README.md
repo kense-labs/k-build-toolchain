@@ -1,6 +1,6 @@
 # k-build-toolchain
 
-K0890 · 编译器发现 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0890 · 编译器发现 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 编译器工具链版本发现与兼容性校验器，按主/次/修订三元组字典序比较探测版本是否满足最低版本门槛。
 
@@ -11,7 +11,7 @@ K0890 · 编译器发现 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import build_toolchain;`：
 
 ```sh
-k add kense-labs/k-build-toolchain --version "^0.1.0"
+k add kense-labs/k-build-toolchain --version "^0.1.1"
 k lock
 k audit
 ```
